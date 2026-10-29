@@ -395,7 +395,7 @@ export const Hero = () => {
           >
             <div className="relative h-20 w-20 overflow-hidden rounded-[2rem] border border-indigo-500/20 shadow-xl shadow-indigo-500/10">
               <Image
-                src="/Assets/images/akshay.jpg"
+                src="/Assets/images/akshay.png"
                 alt="Portrait of Akshay Khot"
                 fill
                 sizes="80px"
