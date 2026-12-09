@@ -20,7 +20,7 @@ const TIMELINE_EVENTS = [
   {
     year: '2025',
     title: 'Full Stack Developer',
-    description: 'Joined Brawizz Tech Pvt Ltd in Pune to architect MERN applications, REST APIs, JWT authentication, and database-driven features.',
+    description: 'Joined Globestar Software Limited in Gurugram, Haryana as a remote Full Stack Developer to architect MERN applications, REST APIs, JWT authentication, and database-driven features.',
   },
 ];
 
